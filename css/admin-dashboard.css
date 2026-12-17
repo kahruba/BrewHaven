@@ -1,0 +1,242 @@
+/* General CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f5f0;
+    color: #33251d;
+}
+/* Navbar */
+.navbar {
+    background-color: #2b1b14;
+    padding: 10px 0;
+}
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    font-size: 23px;
+    font-weight: bold;
+}
+.navbar-brand:hover {
+    color: #d6a56d;
+}
+.navbar-brand img {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.admin-label {
+    color: #d6a56d;
+    font-size: 14px;
+}
+.logout-btn {
+    background-color: #8b5e3c;
+    color: #ffffff;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.logout-btn:hover {
+    background-color: #d6a56d;
+    color: #2b1b14;
+}
+/* Dashboard Container */
+.dashboard-container {
+    padding-top: 35px;
+    padding-bottom: 20px;
+}
+/* Welcome Section */
+.welcome-section {
+    margin-bottom: 28px;
+}
+.welcome-section h2 {
+    font-size: 25px;
+    font-weight: bold;
+    color: #3b281e;
+    margin-bottom: 8px;
+}
+.welcome-section p {
+    color: #777777;
+    font-size: 14px;
+}
+/* Statistics */
+.stats-section {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    margin-bottom: 35px;
+}
+.stat-card {
+    background-color: #ffffff;
+    border: 1px solid #e5d9ce;
+    border-radius: 6px;
+    padding: 20px 10px;
+    text-align: center;
+}
+.stat-card h3 {
+    font-size: 27px;
+    font-weight: bold;
+    color: #8b5e3c;
+    margin-bottom: 6px;
+}
+.stat-card p {
+    font-size: 13px;
+    color: #666666;
+    margin: 0;
+}
+/* Staff Sections */
+.staff-section {
+    background-color: #ffffff;
+    border: 1px solid #e5d9ce;
+    border-radius: 6px;
+    padding: 25px;
+    margin-bottom: 25px;
+    scroll-margin-top: 20px;
+}
+.staff-section h2 {
+    font-size: 22px;
+    font-weight: bold;
+    color: #3b281e;
+    margin-bottom: 20px;
+}
+/* Staff Form */
+.staff-form {
+    background-color: #faf5ef;
+    padding: 20px;
+    border: 1px solid #e5d9ce;
+    border-radius: 5px;
+}
+.form-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #3b281e;
+    margin-bottom: 8px;
+}
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d8c9bb;
+    border-radius: 4px;
+    outline: none;
+    font-size: 13px;
+}
+.form-group input:focus {
+    border-color: #8b5e3c;
+}
+/* Add Button */
+.add-btn {
+    background-color: #3b281e;
+    color: #ffffff;
+    border: none;
+    padding: 9px 20px;
+    margin-top: 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.add-btn:hover {
+    background-color: #8b5e3c;
+}
+/* List Heading */
+.list-heading {
+    font-size: 17px;
+    font-weight: bold;
+    color: #3b281e;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+/* Staff Table */
+.staff-table {
+    vertical-align: middle;
+    margin-bottom: 0;
+}
+.staff-table thead th {
+    background-color: #3b281e;
+    color: #ffffff;
+    padding: 12px;
+    font-size: 13px;
+    font-weight: normal;
+    white-space: nowrap;
+}
+.staff-table tbody td {
+    padding: 12px;
+    font-size: 13px;
+    color: #443329;
+}
+.staff-table tbody tr:hover td {
+    background-color: #faf5ef;
+}
+/* Delete Button */
+.delete-btn {
+    background-color: #a94442;
+    color: #ffffff;
+    border: none;
+    padding: 6px 13px;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+}
+.delete-btn:hover {
+    background-color: #7d2927;
+}
+/* Responsive Design */
+@media (max-width: 992px) {
+    .stats-section {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .form-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 576px) {
+    .navbar-brand {
+        font-size: 18px;
+    }
+    .navbar-brand img {
+        width: 38px;
+        height: 38px;
+    }
+    .nav-right {
+        gap: 10px;
+    }
+    .admin-label {
+        font-size: 12px;
+    }
+    .logout-btn {
+        padding: 7px 12px;
+        font-size: 12px;
+    }
+    .stats-section {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+    .management-grid {
+        grid-template-columns: 1fr;
+    }
+    .management-section,
+    .staff-section {
+        padding: 18px;
+    }
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+

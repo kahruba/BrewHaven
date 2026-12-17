@@ -1,0 +1,167 @@
+/* General CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f5f0;
+    color: #33251d;
+}
+/* Navbar */
+.navbar {
+    background-color: #2b1b14;
+    padding: 1px 0;
+}
+.navbar-brand {
+    font-size: 28px;
+    font-weight: bold;
+    color: #d6a56d;
+}
+.navbar-brand:hover {
+    color: #ffffff;
+}
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.navbar-logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-left: -30px;
+}
+.nav-link {
+    color: #ffffff;
+    margin: 0 10px;
+}
+.nav-link:hover,
+.nav-link.active {
+    color: #d6a56d;
+}
+/* Our Story */
+.story-section {
+    background-color: #ffffff;
+}
+.story-section h2 {
+    color: #5c3927;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.story-section p {
+    color: #665448;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+/* Story Image */
+.story-content {
+    padding: 0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.story-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+}
+/* Mission and Vision */
+.mission-section {
+    background-color: #f8f5f0;
+}
+.section-title {
+    margin-bottom: 40px;
+}
+.section-title h2 {
+    color: #5c3927;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+.section-title p {
+    color: #665448;
+}
+.info-card {
+    background-color: #ffffff;
+    padding: 40px 30px;
+    border-radius: 10px;
+    height: 100%;
+    text-align: center;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+.info-card h3 {
+    color: #8b5e3c;
+    margin-bottom: 20px;
+}
+.info-card p {
+    color: #665448;
+    line-height: 1.8;
+}
+/* Why Choose Us */
+.choose-section {
+    background-color: #ffffff;
+}
+.choose-card {
+    background-color: #eee1d2;
+    padding: 35px 25px;
+    border-radius: 10px;
+    height: 100%;
+    text-align: center;
+    transition: 0.3s;
+}
+.choose-card:hover {
+    transform: translateY(-5px);
+}
+.choose-card h3 {
+    color: #5c3927;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+.choose-card p {
+    color: #665448;
+    line-height: 1.7;
+}
+/* Footer */
+.footer-section {
+    background-color: #2b1b14;
+    color: #ffffff;
+    padding: 35px 0;
+    text-align: left;
+}
+.footer-section h2 {
+    color: #d6a56d;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+.footer-section p {
+    color: #eee1d2;
+    margin-bottom: 10px;
+}
+.footer-section a {
+    color: #d6a56d;
+    text-decoration: none;
+}
+.footer-section a:hover {
+    text-decoration: underline;
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+    .about-header h1 {
+        font-size: 32px;
+    }
+    .section-title h2 {
+        font-size: 26px;
+    }
+    .story-content {
+        margin-top: 25px;
+    }
+}

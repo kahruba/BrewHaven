@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrewHaven - Admin Dashboard</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/admin-dashboard.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo/logo.png" alt="BrewHaven Logo">
+                BrewHaven
+            </a>
+            <div class="nav-right">
+                <span class="admin-label">Admin Panel</span>
+                <button class="logout-btn" onclick="logoutAdmin()">
+                    Logout
+                </button>
+            </div>
+        </div>
+    </nav>
+    <!-- Dashboard -->
+    <div class="container dashboard-container">
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+            <h2>
+                Welcome Back, <span id="adminName">Admin</span>!
+            </h2>
+            <p>Manage your BrewHaven coffee shop.</p>
+        </section>
+        <!-- Statistics -->
+        <section class="stats-section">
+            <div class="stat-card">
+                <h3 id="totalEmployees">0</h3>
+                <p>Total Employees</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="totalStuff">0</h3>
+                <p>Total Stuff</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="totalChefs">0</h3>
+                <p>Total Chefs</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="totalDeliveryMen">0</h3>
+                <p>Total Delivery Men</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="totalOrders">0</h3>
+                <p>Total Orders</p>
+            </div>
+        </section>
+        <!-- Employee Section -->
+        <section class="staff-section" id="employee-section">
+            <h2>Add Employee</h2>
+            <form class="staff-form" data-type="employees">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Name</label>
+                        <input type="text" name="name" placeholder="Enter employee name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Age</label>
+                        <input type="number" name="age" placeholder="Enter age" min="18" max="100" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Contact</label>
+                        <input type="tel" name="contact" placeholder="Enter phone number" required>
+                    </div>
+                </div>
+                <button type="submit" class="add-btn">Add Employee</button>
+            </form>
+            <h3 class="list-heading">Employee List</h3>
+            <div class="table-responsive">
+                <table class="table staff-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Age</th>
+                            <th>Contact</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="employeesList"></tbody>
+                </table>
+            </div>
+        </section>
+        <!-- Chef Section -->
+        <section class="staff-section" id="chef-section">
+            <h2>Add Chef</h2>
+            <form class="staff-form" data-type="chefs">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Name</label>
+                        <input type="text" name="name" placeholder="Enter chef name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Age</label>
+                        <input type="number" name="age" placeholder="Enter age" min="18" max="100" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Contact</label>
+                        <input type="tel" name="contact" placeholder="Enter phone number" required>
+                    </div>
+                </div>
+                <button type="submit" class="add-btn">Add Chef</button>
+            </form>
+            <h3 class="list-heading">Chef List</h3>
+            <div class="table-responsive">
+                <table class="table staff-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Age</th>
+                            <th>Contact</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="chefsList"></tbody>
+                </table>
+            </div>
+        </section>
+        <!-- Delivery Man Section -->
+        <section class="staff-section" id="delivery-section">
+            <h2>Add Delivery Man</h2>
+            <form class="staff-form" data-type="deliveryMen">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Name</label>
+                        <input type="text" name="name" placeholder="Enter delivery man name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Age</label>
+                        <input type="number" name="age" placeholder="Enter age" min="18" max="100" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Contact</label>
+                        <input type="tel" name="contact" placeholder="Enter phone number" required>
+                    </div>
+                </div>
+                <button type="submit" class="add-btn">Add Delivery Man</button>
+            </form>
+            <h3 class="list-heading">Delivery Man List</h3>
+            <div class="table-responsive">
+                <table class="table staff-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Age</th>
+                            <th>Contact</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="deliveryMenList"></tbody>
+                </table>
+            </div>
+        </section>
+        <!-- Stuff Section -->
+        <section class="staff-section" id="stuff-section">
+            <h2>Add Stuff</h2>
+            <form class="staff-form" data-type="stuff">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Name</label>
+                        <input type="text" name="name" placeholder="Enter stuff name" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Age</label>
+                        <input type="number" name="age" placeholder="Enter age" min="18" max="100" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Contact</label>
+                        <input type="tel" name="contact" placeholder="Enter phone number" required>
+                    </div>
+                </div>
+                <button type="submit" class="add-btn">Add Stuff</button>
+            </form>
+            <h3 class="list-heading">Stuff List</h3>
+            <div class="table-responsive">
+                <table class="table staff-table">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Age</th>
+                            <th>Contact</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="stuffList"></tbody>
+                </table>
+            </div>
+        </section>
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="js/admin-dashboard.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,248 @@
+/* General CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f5f0;
+    color: #33251d;
+}
+/* Navigation Bar */
+.navbar {
+    background-color: #2b1b14;
+    padding: 1px 0;
+}
+.navbar-brand {
+    font-size: 28px;
+    font-weight: bold;
+    color: #d6a56d;
+}
+.navbar-brand:hover {
+    color: #ffffff;
+}
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.navbar-logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-left: -30px;
+}
+.nav-link {
+    color: #ffffff;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+.nav-link:hover,
+.nav-link.active {
+    color: #d6a56d;
+}
+/* Hero Section */
+.hero-section {
+    background-color: #3b281e;
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    color: #ffffff;
+    padding: 10px 0;
+    position: relative;
+    overflow: hidden;
+}
+/* Full Section Image */
+.hero-section .container {
+    position: static;
+}
+.hero-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+/* Keep Text Above Image */
+.hero-section .col-lg-7 {
+    position: relative;
+    z-index: 1;
+}
+.hero-section h1 {
+    font-size: 45px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.hero-section h1 span {
+    color: #d6a56d;
+}
+.hero-section h2 {
+    font-size: 28px;
+    color: #d6a56d;
+    margin-bottom: 20px;
+}
+.hero-section p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+    max-width: 550px;
+}
+/* Coffee Button */
+.btn-coffee {
+    background-color: #8b5e3c;
+    color: #ffffff;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+.btn-coffee:hover {
+    background-color: #d6a56d;
+    color: #2b1b14;
+}
+/* About Section */
+.about-section {
+    background-color: #ffffff;
+}
+.about-section h2 {
+    color: #5c3927;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+.about-section p {
+    color: #665448;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+.about-content {
+    padding: 0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.about-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px;
+}
+/* Menu Section */
+.menu-section {
+    background-color: #f8f5f0;
+}
+.section-title {
+    margin-bottom: 30px;
+}
+.section-title h2 {
+    color: #5c3927;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+.section-title p {
+    color: #665448;
+}
+/* Menu Card */
+.menu-card {
+    background-color: #ffffff;
+    padding: 0;
+    border-radius: 10px;
+    text-align: left;
+    height: 100%;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+.menu-card:hover {
+    transform: translateY(-5px);
+}
+/* Menu Image */
+.menu-image {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+/* Menu Card Content */
+.menu-card-content {
+    padding: 25px;
+    text-align: left;
+}
+.menu-card h3 {
+    color: #5c3927;
+    font-size: 23px;
+    margin-bottom: 12px;
+}
+.menu-card p {
+    color: #665448;
+    line-height: 1.6;
+}
+.menu-card h4 {
+    color: #8b5e3c;
+    font-weight: bold;
+    margin-top: 15px;
+}
+/* View More */
+.view-more {
+    margin-top: 30px;
+}
+/* Footer */
+.footer-section {
+    background-color: #2b1b14;
+    color: #ffffff;
+    padding: 35px 0;
+    text-align: left;
+}
+.footer-section h2 {
+    color: #d6a56d;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+.footer-section p {
+    color: #eee1d2;
+    margin-bottom: 10px;
+}
+.footer-section a {
+    color: #d6a56d;
+    text-decoration: none;
+}
+.footer-section a:hover {
+    text-decoration: underline;
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: 400px;
+        padding: 60px 0;
+    }
+    .hero-section h1 {
+        font-size: 32px;
+    }
+    .hero-section h2 {
+        font-size: 23px;
+    }
+    .about-section h2,
+    .section-title h2,
+    .contact-section h2 {
+        font-size: 27px;
+    }
+    .about-content {
+        margin-top: 25px;
+    }
+    .menu-card {
+        margin-bottom: 10px;
+    }
+}
+
+
+

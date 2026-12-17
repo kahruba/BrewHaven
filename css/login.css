@@ -1,0 +1,144 @@
+/* General CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f5f0;
+    color: #33251d;
+}
+/* Navigation Bar */
+.navbar {
+    background-color: #2b1b14;
+    padding: 1px 0;
+}
+.navbar-brand {
+    font-size: 28px;
+    font-weight: bold;
+    color: #d6a56d;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.navbar-brand:hover {
+    color: #ffffff;
+}
+.navbar-logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-left: -30px;
+}
+.nav-link {
+    color: #ffffff;
+    margin: 0 10px;
+}
+.nav-link:hover,
+.nav-link.active {
+    color: #d6a56d;
+}
+/* Login Section */
+.login-section {
+    min-height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    background-color: #f8f5f0;
+}
+.login-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.10);
+}
+/* Login Header */
+.login-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.login-header h1 {
+    color: #5c3927;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.login-header p {
+    color: #665448;
+    font-size: 15px;
+}
+/* Form */
+.form-label {
+    color: #5c3927;
+    font-weight: bold;
+}
+.form-control {
+    padding: 12px;
+    border: 1px solid #c8ad98;
+    border-radius: 6px;
+}
+.form-control:focus {
+    border-color: #8b5e3c;
+    box-shadow: 0 0 5px rgba(139, 94, 60, 0.3);
+}
+/* Login Button */
+.login-btn {
+    width: 100%;
+    background-color: #8b5e3c;
+    color: #ffffff;
+    padding: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    margin-top: 10px;
+    border: none;
+}
+.login-btn:hover {
+    background-color: #5c3927;
+    color: #ffffff;
+}
+/* Registration Link */
+.register-text {
+    text-align: center;
+    margin-top: 22px;
+    color: #665448;
+}
+.register-text a {
+    color: #8b5e3c;
+    font-weight: bold;
+    text-decoration: none;
+}
+.register-text a:hover {
+    color: #d6a56d;
+    text-decoration: underline;
+}
+/* Footer */
+.footer-section {
+    background-color: #2b1b14;
+    color: #ffffff;
+    padding: 30px 0;
+    text-align: center;
+}
+.footer-section h2 {
+    color: #d6a56d;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.footer-section p {
+    color: #eee1d2;
+    margin-bottom: 0;
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+    .login-container {
+        padding: 30px 22px;
+    }
+    .login-header h1 {
+        font-size: 28px;
+    }
+}

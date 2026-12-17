@@ -1,0 +1,216 @@
+/* General CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f5f0;
+    color: #33251d;
+}
+/* Navigation Bar */
+.navbar {
+    background-color: #2b1b14;
+    padding: 8px 0;
+}
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: bold;
+}
+.navbar-brand:hover {
+    color: #d6a56d;
+}
+.navbar-logo {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.navbar-nav {
+    align-items: center;
+    gap: 15px;
+}
+.navbar .navbar-nav .nav-link {
+    color: #ffffff;
+    font-size: 16px;
+}
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link.active {
+    color: #d6a56d !important;
+}
+.navbar-toggler {
+    background-color: #d6a56d;
+}
+.logout-btn {
+    background-color: #d6a56d;
+    color: #2b1b14;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.logout-btn:hover {
+    background-color: #ffffff;
+}
+/* Checkout Section */
+.checkout-section {
+    min-height: 700px;
+    padding: 60px 0;
+}
+.checkout-header {
+    text-align: center;
+    margin-bottom: 45px;
+}
+.checkout-header h1 {
+    font-size: 38px;
+    font-weight: bold;
+    color: #3b281e;
+    margin-bottom: 10px;
+}
+.checkout-header p {
+    color: #765b49;
+    font-size: 16px;
+}
+/* Checkout Card */
+.checkout-card,
+.order-summary {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+.checkout-card h3,
+.order-summary h3 {
+    font-size: 23px;
+    font-weight: bold;
+    color: #3b281e;
+    margin-bottom: 25px;
+}
+.form-label {
+    font-weight: bold;
+    color: #5c3927;
+}
+.form-control,
+.form-select {
+    padding: 11px;
+    border: 1px solid #d9c8b9;
+    border-radius: 5px;
+}
+.form-control:focus,
+.form-select:focus {
+    border-color: #8b5e3c;
+    box-shadow: 0 0 0 0.2rem rgba(139, 94, 60, 0.15);
+}
+textarea.form-control {
+    resize: vertical;
+}
+.place-order-btn {
+    width: 100%;
+    padding: 13px;
+    margin-top: 10px;
+    background-color: #3b281e;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.place-order-btn:hover {
+    background-color: #8b5e3c;
+}
+/* Order Summary */
+.order-summary {
+    position: sticky;
+    top: 25px;
+}
+.order-product {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 18px;
+    color: #5c3927;
+}
+.order-product-info {
+    flex: 1;
+}
+.order-product-name {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.order-product-quantity {
+    color: #765b49;
+    font-size: 14px;
+}
+.order-product-price {
+    font-weight: bold;
+    white-space: nowrap;
+}
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 18px;
+    font-size: 16px;
+}
+.total-row {
+    font-size: 19px;
+    font-weight: bold;
+    color: #3b281e;
+}
+/* Empty Order */
+.empty-order {
+    text-align: center;
+    padding: 30px 15px;
+}
+.empty-order h4 {
+    color: #3b281e;
+    margin-bottom: 10px;
+}
+.empty-order p {
+    color: #765b49;
+}
+.empty-order a {
+    color: #8b5e3c;
+    font-weight: bold;
+    text-decoration: none;
+}
+/* Footer */
+.footer-section {
+    background-color: #2b1b14;
+    color: #ffffff;
+    text-align: center;
+    padding: 30px 0;
+}
+.footer-section h2 {
+    color: #d6a56d;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+.footer-section p {
+    margin-bottom: 0;
+}
+/* Responsive Design */
+@media (max-width: 991px) {
+    .order-summary {
+        position: static;
+        margin-top: 25px;
+    }
+}
+@media (max-width: 768px) {
+    .checkout-section {
+        padding: 40px 0;
+    }
+    .checkout-card,
+    .order-summary {
+        padding: 22px;
+    }
+    .checkout-header h1 {
+        font-size: 32px;
+    }
+}

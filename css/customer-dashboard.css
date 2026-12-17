@@ -1,0 +1,218 @@
+/* General CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f5f0;
+    color: #33251d;
+}
+/* Navigation Bar */
+.navbar {
+    background-color: #2b1b14;
+    padding: 8px 0;
+}
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: bold;
+}
+.navbar .navbar-nav .nav-link {
+    color: #ffffff;
+}
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link.active {
+    color: #d6a56d !important;
+}
+.navbar-logo {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.navbar-nav {
+    align-items: center;
+    gap: 15px;
+}
+.nav-link {
+    color: #ffffff;
+    font-size: 16px;
+}
+.nav-link:hover,
+.nav-link.active {
+    color: #d6a56d;
+}
+.navbar-toggler {
+    background-color: #d6a56d;
+}
+.logout-btn {
+    background-color: #d6a56d;
+    color: #2b1b14;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.logout-btn:hover {
+    background-color: #ffffff;
+}
+/* Welcome Section */
+.dashboard-welcome {
+    background-color: #3b281e;
+    color: #ffffff;
+    padding: 75px 0;
+    text-align: center;
+}
+.welcome-text {
+    color: #d6a56d;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.dashboard-welcome h1 {
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.dashboard-welcome h1 span {
+    color: #d6a56d;
+}
+.dashboard-welcome p:last-child {
+    font-size: 17px;
+    color: #e5d9ce;
+}
+/* Dashboard Section */
+.dashboard-section {
+    padding: 65px 0 80px;
+}
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.section-subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 40px;
+}
+/* Dashboard Cards */
+.dashboard-card {
+    background-color: #ffffff;
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 12px;
+    height: 100%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+.dashboard-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.13);
+}
+.card-icon {
+    font-size: 45px;
+    margin-bottom: 18px;
+}
+.dashboard-card h3 {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+.dashboard-card p {
+    color: #777;
+    min-height: 48px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+.dashboard-btn {
+    display: inline-block;
+    background-color: #8b5e3c;
+    color: #ffffff;
+    text-decoration: none;
+    border: none;
+    padding: 11px 23px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.dashboard-btn:hover {
+    background-color: #5c3927;
+    color: #ffffff;
+}
+.logout-dashboard-btn {
+    background-color: #6b3028;
+}
+.logout-dashboard-btn:hover {
+    background-color: #482019;
+}
+/* Profile Section */
+.profile-section {
+    display: none;
+    background-color: #ffffff;
+    max-width: 600px;
+    margin: 50px auto 0;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+.profile-section h2 {
+    font-size: 27px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+.profile-details p {
+    font-size: 16px;
+    margin-bottom: 15px;
+    overflow-wrap: anywhere;
+}
+/* Footer */
+.footer-section {
+    background-color: #2b1b14;
+    color: #ffffff;
+    padding: 30px 0;
+    text-align: center;
+}
+.footer-section h2 {
+    color: #d6a56d;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.footer-section p {
+    color: #eee1d2;
+    margin-bottom: 0;
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+    .dashboard-welcome {
+        padding: 55px 15px;
+    }
+    .dashboard-welcome h1 {
+        font-size: 30px;
+    }
+    .dashboard-welcome p:last-child {
+        font-size: 15px;
+    }
+    .dashboard-section {
+        padding: 45px 0;
+    }
+    .section-title {
+        font-size: 27px;
+    }
+    .navbar-nav {
+        align-items: flex-start;
+        padding-top: 15px;
+    }
+    .profile-section {
+        margin-left: 12px;
+        margin-right: 12px;
+    }
+}

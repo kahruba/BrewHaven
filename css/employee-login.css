@@ -1,0 +1,158 @@
+/* General CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f5f0;
+    color: #33251d;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+/* Navigation Bar */
+.navbar {
+    background-color: #2b1b14;
+    padding: 8px 0;
+}
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: bold;
+}
+.navbar-brand:hover {
+    color: #d6a56d;
+}
+.navbar-logo {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.back-home {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+.back-home:hover {
+    color: #d6a56d;
+}
+/* Login Section */
+.login-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+}
+.login-container {
+    width: 100%;
+    max-width: 450px;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
+}
+/* Login Header */
+.login-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.employee-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+.login-header h1 {
+    font-size: 30px;
+    font-weight: bold;
+    color: #3b281e;
+    margin-bottom: 10px;
+}
+.login-header p {
+    color: #777777;
+    font-size: 14px;
+}
+/* Form */
+.form-group {
+    margin-bottom: 22px;
+}
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #3b281e;
+}
+.form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d8c9bb;
+    border-radius: 6px;
+    outline: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+.form-group input:focus {
+    border-color: #8b5e3c;
+    box-shadow: 0 0 5px rgba(139, 94, 60, 0.25);
+}
+/* Login Button */
+.login-btn {
+    width: 100%;
+    padding: 13px;
+    background-color: #3b281e;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.login-btn:hover {
+    background-color: #8b5e3c;
+}
+/* Login Note */
+.login-note {
+    text-align: center;
+    margin-top: 22px;
+    margin-bottom: 0;
+    font-size: 13px;
+    color: #888888;
+}
+/* Footer */
+.footer-section {
+    background-color: #2b1b14;
+    color: #ffffff;
+    padding: 30px 0;
+    text-align: center;
+}
+.footer-section h2 {
+    color: #d6a56d;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.footer-section p {
+    color: #eee1d2;
+    margin-bottom: 0;
+}
+/* Responsive Design */
+@media (max-width: 480px) {
+    .login-container {
+        padding: 28px 20px;
+    }
+    .login-header h1 {
+        font-size: 25px;
+    }
+    .navbar-brand {
+        font-size: 21px;
+    }
+}
+
+
